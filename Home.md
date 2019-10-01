@@ -1,1 +1,65 @@
-Welcome to the portal wiki!
+
+
+### Koncepcja systemu
+
+#### Cel projektu
+Głównym celem projektu jest stworzenie systemu do analizy tekstu wybranego portalu. System będzie pobierał zawartości wpisów użytkowników, a następnie korzystając z biblioteki NLP (Natural Language Processing) każdy wpis będzie klasyfikowany według kilku zdefiniowanych kategorii. 
+
+System nie będzie posiadał graficznego interfejsu użytkownika, natomiast użytkownik w konsoli będzie mógł przeglądać sklasyfikowane wpisy. WebScrapper będzie pobierał oraz przetwarzał wpisy, a następnie zapisywał je do bazy danych w celach statycznych.
+
+#### Lista wymagań
+
+System musi:
+- posiadać dostęp do internetu
+- posiadać dostęp do bazy danych, aby zapisywać sklasyfikowane wpisy w celach statystycznych
+- posiadać zdefiniowaną strukturę wpisów konkretnego portalu (nie można użyć jednej struktury do kilku portali, ze względu na zupełnie różne podejścia tworzenia witryn internetowych)
+- posiadać zainstalowaną bibliotekę do NLP (Natural Language Processing)
+
+#### Aktorzy oraz przypadki użycia systemu 
+  
+![Aktorzy w systemie ](images/actors_in_system.jpg)
+
+##### Aktorzy
+Użytkownik - posiada dostęp do konsoli, w której może przeglądać oraz wyświetlać sklasyfikowane wpisy
+WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za dostarczanie danych do systemu
+
+##### Przypadki użycia systemu
+
+**UC-1 Pobieranie wpisów z portalu**
+
+- **Cel:** Pobranie zawartości portalu oraz wybranie przydatnych danych ze struktury html  
+- **Aktor​​ główny:** WebScrapper
+- **Warunek początkowy:​** Wpis nie istnieje w bazie danych  
+- **Gł. scenariusz:​**
+  1. WebScrapper wchodzi na stronę internetową portalu
+  2. Pobiera zawartość
+  3. Przetwarza w poszukiwaniu wpisu
+  4. Pobiera kolejne linki z wpisami
+  
+**UC-2 Klasyfikacja wpisów**
+
+- **Cel:** Pobrany wpis zostaje przetworzony przez bibliotekę NLP, która dokona klasyfikacji wpisu  
+- **Aktor​​ główny:** WebScrapper
+- **Warunek początkowy:​** Wpis posiada zawartość oraz jest w języku angielskim
+- **Gł. scenariusz:​**
+  1. WebScrapper przekazuje pobrany wpis do biblioteki NLP
+  2. Biblioteka po przetworzeniu zwraca informacje o klasyfikacji
+  
+**UC-3 Zapis sklasyfikowanego wpisu do bazy danych**
+
+- **Cel:** Sklasyfikowany wpis zostaje zapisy do bazy danych  
+- **Aktor​​ główny:** WebScrapper
+- **Warunek początkowy:​** Wpis został poprawnie sklasyfikowany przez bibliotekę NLP
+- **Gł. scenariusz:​**
+  1. WebScrapper zapisuje wpis do bazy danych
+
+**UC-4 Wyświetlanie sklasyfikowanych wpisów**
+
+- **Cel:** Udostępnienie użytkowniki możliwości przeglądania sklasyfikowanych wpisów  
+- **Aktor​​ główny:** Użytkownik
+- **Warunek początkowy:​** W bazie danych znajdują się sklasyfikowane wpisy
+- **Gł. scenariusz:​**
+  1. Użytkownik uruchamia konsolę
+  2. W oknie konsoli wybiera dostępne klasyfikacje
+  3. System zwraca dostępne klasyfikacje oraz powiązane z nimi wpisy
+  
