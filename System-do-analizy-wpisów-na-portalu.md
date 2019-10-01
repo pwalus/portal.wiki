@@ -63,3 +63,13 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
   2. W oknie konsoli wybiera dostępne klasyfikacje
   3. System zwraca dostępne klasyfikacje oraz powiązane z nimi wpisy
   
+## Propozycja architektury
+
+![Architektura systemu](images/architecture.jpg)
+
+## Propozycja technologii
+- System zostanie zaimplementowany w języku Java
+- Użytkownik będzie korzystał z konsoli
+- WebScrapper będzie korzystał z biblioteki Apache Nutch, do pobierania wpisów z portalu
+- WebScrapper będzie korzystał z biblioteki [ParallelDots-Java-API](https://github.com/ParallelDots/ParallelDots-Java-API), do klasyfikowania wpisów
+- Dane będą zapisywane w bazie danych MySQL
