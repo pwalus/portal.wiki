@@ -28,7 +28,7 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
 **UC-1 Pobieranie wpisów z portalu**
 
 - **Cel:** Pobranie zawartości portalu oraz wybranie przydatnych danych ze struktury html  
-- **Aktor​​ główny:** WebScrapper
+- **Aktor​​ główny:** WebScrapper
 - **Warunek początkowy:​** Wpis nie istnieje w bazie danych  
 - **Gł. scenariusz:​**
   1. WebScrapper wchodzi na stronę internetową portalu
@@ -39,7 +39,7 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
 **UC-2 Klasyfikacja wpisów**
 
 - **Cel:** Pobrany wpis zostaje przetworzony przez bibliotekę NLP, która dokona klasyfikacji wpisu  
-- **Aktor​​ główny:** WebScrapper
+- **Aktor​​ główny:** WebScrapper
 - **Warunek początkowy:​** Wpis posiada zawartość oraz jest w języku angielskim
 - **Gł. scenariusz:​**
   1. WebScrapper przekazuje pobrany wpis do biblioteki NLP
@@ -48,7 +48,7 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
 **UC-3 Zapis sklasyfikowanego wpisu do bazy danych**
 
 - **Cel:** Sklasyfikowany wpis zostaje zapisy do bazy danych  
-- **Aktor​​ główny:** WebScrapper
+- **Aktor​​ główny:** WebScrapper
 - **Warunek początkowy:​** Wpis został poprawnie sklasyfikowany przez bibliotekę NLP
 - **Gł. scenariusz:​**
   1. WebScrapper zapisuje wpis do bazy danych
@@ -56,7 +56,7 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
 **UC-4 Wyświetlanie sklasyfikowanych wpisów**
 
 - **Cel:** Udostępnienie użytkowniki możliwości przeglądania sklasyfikowanych wpisów  
-- **Aktor​​ główny:** Użytkownik
+- **Aktor​​ główny:** Użytkownik
 - **Warunek początkowy:​** W bazie danych znajdują się sklasyfikowane wpisy
 - **Gł. scenariusz:​**
   1. Użytkownik uruchamia konsolę
