@@ -1,13 +1,13 @@
 
 
-### Koncepcja systemu
+# Koncepcja systemu
 
-#### Cel projektu
+## Cel projektu
 Głównym celem projektu jest stworzenie systemu do analizy tekstu wybranego portalu. System będzie pobierał zawartości wpisów użytkowników, a następnie korzystając z biblioteki NLP (Natural Language Processing) każdy wpis będzie klasyfikowany według kilku zdefiniowanych kategorii. 
 
 System nie będzie posiadał graficznego interfejsu użytkownika, natomiast użytkownik w konsoli będzie mógł przeglądać sklasyfikowane wpisy. WebScrapper będzie pobierał oraz przetwarzał wpisy, a następnie zapisywał je do bazy danych w celach statycznych.
 
-#### Lista wymagań
+## Lista wymagań
 
 System musi:
 - posiadać dostęp do internetu
@@ -15,15 +15,15 @@ System musi:
 - posiadać zdefiniowaną strukturę wpisów konkretnego portalu (nie można użyć jednej struktury do kilku portali, ze względu na zupełnie różne podejścia tworzenia witryn internetowych)
 - posiadać zainstalowaną bibliotekę do NLP (Natural Language Processing)
 
-#### Aktorzy oraz przypadki użycia systemu 
+## Aktorzy oraz przypadki użycia systemu 
   
 ![Aktorzy w systemie ](images/actors_in_system.jpg)
 
-##### Aktorzy
+### Aktorzy
 Użytkownik - posiada dostęp do konsoli, w której może przeglądać oraz wyświetlać sklasyfikowane wpisy
 WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za dostarczanie danych do systemu
 
-##### Przypadki użycia systemu
+### Przypadki użycia systemu
 
 **UC-1 Pobieranie wpisów z portalu**
 
