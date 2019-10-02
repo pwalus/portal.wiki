@@ -1,5 +1,3 @@
-
-
 # Koncepcja systemu
 
 ## Cel projektu
@@ -23,7 +21,7 @@ System musi:
 Użytkownik - posiada dostęp do konsoli, w której może przeglądać oraz wyświetlać sklasyfikowane wpisy
 WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za dostarczanie danych do systemu
 
-### Przypadki użycia systemu
+### Wymagania funkcjonalne
 
 **UC-1 Pobieranie wpisów z portalu**
 
@@ -63,6 +61,26 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
   2. W oknie konsoli wybiera dostępne klasyfikacje
   3. System zwraca dostępne klasyfikacje oraz powiązane z nimi wpisy
   
+### Wymagania niefunkcjonalne
+
+#### Wymagania produktowe
+Aplikacja
+- system powinien być wydajny
+- system powinien w szybko sposób reagować na wydarzenia
+
+Baza danych
+- Baza danych zrealizowana w MySQL
+- Pełen backup bazy danych powinien być tworzony przynajmniej raz w tygodniu
+
+#### Wymagania organizacyjne
+Wsparcie techniczne
+- Dostępna instrukcja użytkownika
+- Po wdrożeniu systemu możliwość jego aktualizacji oraz rozbudowy aplikacji o nowe funkcjonalności
+
+#### Wymagania zewnętrzne
+Aspekty prawne
+- System powinien przestrzegać zarządzenia RODO o ochronie praw osobowych
+
 ## Propozycja architektury
 
 ![Architektura systemu](images/architecture.jpg)
@@ -73,3 +91,17 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
 - WebScrapper będzie korzystał z biblioteki Apache Nutch, do pobierania wpisów z portalu
 - WebScrapper będzie korzystał z biblioteki [ParallelDots-Java-API](https://github.com/ParallelDots/ParallelDots-Java-API), do klasyfikowania wpisów
 - Dane będą zapisywane w bazie danych MySQL
+
+## Diagram klas
+
+### Dla użytkownika
+![Diagram klas użytkownika](images/class_diagram_app.jpg)
+
+### Dla WebScraper'a
+![Diagram klas webscrapera](images/class_diagram_web.jpg)
+
+## Planowane testy
+- Testy jednostkowe poszczególnych klas
+- Testy integracyjne zapisu danych do bazy danych
+- Testy integracyjne odczytu danych z bazy danych
+- Testy sprawdzające funkcjonalność pobierania wpisów z portalu
