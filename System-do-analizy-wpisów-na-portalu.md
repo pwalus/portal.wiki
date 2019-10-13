@@ -15,7 +15,7 @@ System musi:
 
 ## Aktorzy oraz przypadki użycia systemu 
   
-![Aktorzy w systemie ](images/actors_in_system.jpg)
+![Aktorzy w systemie ](images/actors_in_system_1.jpg)
 
 ### Aktorzy
 Użytkownik - posiada dostęp do konsoli, w której może przeglądać oraz wyświetlać sklasyfikowane wpisy
