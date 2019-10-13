@@ -1,7 +1,7 @@
 # Koncepcja systemu
 
 ## Cel projektu
-Głównym celem projektu jest stworzenie systemu do analizy tekstu wybranego portalu. System będzie pobierał zawartości wpisów użytkowników, a następnie korzystając z biblioteki NLP (Natural Language Processing) każdy wpis będzie klasyfikowany według kilku zdefiniowanych kategorii. 
+Głównym celem projektu jest stworzenie systemu do analizy tekstu wybranego portalu. System będzie pobierał zawartości wpisów użytkowników, a następnie korzystając z API NLP (Natural Language Processing) każdy wpis będzie klasyfikowany według kilku zdefiniowanych kategorii. 
 
 System nie będzie posiadał graficznego interfejsu użytkownika, natomiast użytkownik w konsoli będzie mógł przeglądać sklasyfikowane wpisy. WebScrapper będzie pobierał oraz przetwarzał wpisy, a następnie zapisywał je do bazy danych w celach statycznych.
 
@@ -11,7 +11,7 @@ System musi:
 - posiadać dostęp do internetu
 - posiadać dostęp do bazy danych, aby zapisywać sklasyfikowane wpisy w celach statystycznych
 - posiadać zdefiniowaną strukturę wpisów konkretnego portalu (nie można użyć jednej struktury do kilku portali, ze względu na zupełnie różne podejścia tworzenia witryn internetowych)
-- posiadać zainstalowaną bibliotekę do NLP (Natural Language Processing)
+- posiadać dostęp do API NLP (Natural Language Processing)
 
 ## Aktorzy oraz przypadki użycia systemu 
   
@@ -36,18 +36,18 @@ WebScrapper - zajmuję się przetwarzaniem wpisów. Jest odpowiedzialny tylko za
   
 **UC-2 Klasyfikacja wpisów**
 
-- **Cel:** Pobrany wpis zostaje przetworzony przez bibliotekę NLP, która dokona klasyfikacji wpisu  
+- **Cel:** Pobrany wpis zostaje przetworzony przez API NLP, która dokona klasyfikacji wpisu  
 - **Aktor​​ główny:** WebScrapper
 - **Warunek początkowy:​** Wpis posiada zawartość oraz jest w języku angielskim
 - **Gł. scenariusz:​**
-  1. WebScrapper przekazuje pobrany wpis do biblioteki NLP
+  1. WebScrapper przekazuje pobrany wpis do API NLP
   2. Biblioteka po przetworzeniu zwraca informacje o klasyfikacji
   
 **UC-3 Zapis sklasyfikowanego wpisu do bazy danych**
 
 - **Cel:** Sklasyfikowany wpis zostaje zapisy do bazy danych  
 - **Aktor​​ główny:** WebScrapper
-- **Warunek początkowy:​** Wpis został poprawnie sklasyfikowany przez bibliotekę NLP
+- **Warunek początkowy:​** Wpis został poprawnie sklasyfikowany przez API NLP
 - **Gł. scenariusz:​**
   1. WebScrapper zapisuje wpis do bazy danych
 
@@ -89,7 +89,7 @@ Aspekty prawne
 - System zostanie zaimplementowany w języku Java
 - Użytkownik będzie korzystał z konsoli
 - WebScrapper będzie korzystał z biblioteki Apache Nutch, do pobierania wpisów z portalu
-- WebScrapper będzie korzystał z biblioteki [ParallelDots-Java-API](https://github.com/ParallelDots/ParallelDots-Java-API), do klasyfikowania wpisów
+- WebScrapper będzie korzystał z API [ParallelDots-Java-API](https://github.com/ParallelDots/ParallelDots-Java-API), do klasyfikowania wpisów
 - Dane będą zapisywane w bazie danych MySQL
 
 ## Diagram klas
