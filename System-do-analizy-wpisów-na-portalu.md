@@ -105,3 +105,18 @@ Aspekty prawne
 - Testy integracyjne zapisu danych do bazy danych
 - Testy integracyjne odczytu danych z bazy danych
 - Testy sprawdzające funkcjonalność pobierania wpisów z portalu
+
+## Harmonogram zadań
+
+Zjazd 3
+- Webscrapping portalu
+Zjazd 4
+- Analiza wpisów
+Zjazd 5
+- Konsola użytkownika
+Zjazd 6 
+- Testy
+Zjazd 7
+- Prezentacja projektu
+Zjazd 8
+- Dokumentacja systemu
