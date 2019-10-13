@@ -108,15 +108,15 @@ Aspekty prawne
 
 ## Harmonogram zadań
 
-Zjazd 3
+##### Zjazd 3
 - Webscrapping portalu
-Zjazd 4
+##### Zjazd 4
 - Analiza wpisów
-Zjazd 5
+##### Zjazd 5
 - Konsola użytkownika
-Zjazd 6 
+##### Zjazd 6 
 - Testy
-Zjazd 7
+##### Zjazd 7
 - Prezentacja projektu
-Zjazd 8
+##### Zjazd 8
 - Dokumentacja systemu
