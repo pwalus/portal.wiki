@@ -83,7 +83,7 @@ Aspekty prawne
 
 ## Propozycja architektury
 
-![Architektura systemu](images/architecture.jpg)
+![Architektura systemu](images/architecture_v1.jpg)
 
 ## Propozycja technologii
 - System zostanie zaimplementowany w języku Java
