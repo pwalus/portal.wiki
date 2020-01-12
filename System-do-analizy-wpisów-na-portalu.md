@@ -114,7 +114,7 @@ Aspekty prawne
 
 ![Architektura systemu](images/architecture_v1.jpg)
 
-## Propozycja technologii
+## Użyte technologie
 - System zostanie zaimplementowany w języku Java
 - Użytkownik będzie korzystał z konsoli
 - WebScrapper będzie korzystał z biblioteki Apache Nutch, do pobierania wpisów z portalu
@@ -129,7 +129,7 @@ Aspekty prawne
 ### Dla WebScraper'a
 ![Diagram klas webscrapera](images/class_diagram_web.jpg)
 
-## Planowane testy
+## Przygotowane testy
 - Testy jednostkowe poszczególnych klas
 - Testy integracyjne zapisu danych do bazy danych
 - Testy integracyjne odczytu danych z bazy danych
