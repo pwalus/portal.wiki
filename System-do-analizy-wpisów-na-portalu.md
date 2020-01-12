@@ -1,3 +1,32 @@
+# Dokumentacja użytkownika
+
+**Do uruchomienia konieczna jest Java w wersji 8 oraz baza danych mysql**
+
+1. Kompilacja systemu
+
+```
+./gradlew clean build
+```
+
+2. Uruchomienie systemu
+
+```
+java -jar build/libs/portal.jar
+```
+
+3. Po całkowitym uruchomieniu systemu, możliwe będzie wpisywanie odpowiednich komend. Gdy system będzie gotowy zostanie wyświetlone
+
+```
+2020-01-12 16:50:13.006  INFO 61926 --- [           main] portal.Main                              : Started Main in 7.216 seconds (JVM running for 7.913)
+shell:>
+```
+
+## Dostępne komendy
+
+- **crawl-git-hub**: Pobiera komentarze z podanego repozytorium GitHub i zapisuje do bazy danych. Podczas przetwarzania inny wątek pobiera nowo powstałe wpisy i je analizuje
+- **statistic:all**: Wyświetla statystki przetworzonych wpisów dla wszystkich projektów
+- **statistic:for:project**: Wyświetla statystki przetworzonych wpisów dla konkretnego projektów
+
 # Koncepcja systemu
 
 ## Cel projektu
@@ -70,16 +99,16 @@ Aplikacja
 
 Baza danych
 - Baza danych zrealizowana w MySQL
-- Pełen backup bazy danych powinien być tworzony przynajmniej raz w tygodniu
+- Pełen backup bazy danych powinien być tworzony przynajmniej raz w tygodniu
 
 #### Wymagania organizacyjne
 Wsparcie techniczne
 - Dostępna instrukcja użytkownika
-- Po wdrożeniu systemu możliwość jego aktualizacji oraz rozbudowy aplikacji o nowe funkcjonalności
+- Po wdrożeniu systemu możliwość jego aktualizacji oraz rozbudowy aplikacji o nowe funkcjonalności
 
-#### Wymagania zewnętrzne
+#### Wymagania zewnętrzne
 Aspekty prawne
-- System powinien przestrzegać zarządzenia RODO o ochronie praw osobowych
+- System powinien przestrzegać zarządzenia RODO o ochronie praw osobowych
 
 ## Propozycja architektury
 
